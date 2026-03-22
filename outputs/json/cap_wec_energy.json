@@ -1,0 +1,35 @@
+{
+  "city": "",
+  "drivers": [
+    "stakeholder pressure",
+    "regulatory requirements",
+    "climate policy frameworks (TCFD)",
+    "technological innovation",
+    "need to balance environmental goals with reliable energy supply"
+  ],
+  "risks": [
+    "regulatory uncertainty",
+    "extreme weather affecting infrastructure",
+    "evolving energy markets",
+    "technological changes"
+  ],
+  "mitigation": [
+    "40% reduction in emissions by 2030 and 80% by 2050 (baseline 2005)",
+    "transitioning from coal to natural gas and renewables",
+    "expanding wind and solar capacity",
+    "improving energy efficiency",
+    "modernizing infrastructure"
+  ],
+  "adaptation": [
+    "grid resilience improvements",
+    "infrastructure upgrades",
+    "diversification of energy sources",
+    "planning for extreme weather events and demand variability"
+  ],
+  "resilience": [
+    "scenario analysis",
+    "long-term planning aligned with IPCC pathways",
+    "stakeholder engagement",
+    "investment in flexible and reliable energy systems"
+  ]
+}

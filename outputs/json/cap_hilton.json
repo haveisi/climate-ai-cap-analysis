@@ -1,0 +1,40 @@
+{
+  "city": "Hilton",
+  "drivers": [
+    "global ESG commitments",
+    "alignment with UN Sustainable Development Goals",
+    "science-based targets (SBTi)",
+    "regulatory pressures",
+    "investor expectations",
+    "operational efficiency improvements across the hospitality sector"
+  ],
+  "risks": [
+    "extreme weather events",
+    "flooding",
+    "sea-level rise",
+    "temperature increases affecting hotel operations",
+    "carbon pricing",
+    "regulatory changes",
+    "market demand shifts",
+    "reputational risks"
+  ],
+  "mitigation": [
+    "reduce emissions intensity by 75% in managed hotels by 2030 (baseline 2008)",
+    "reduce emissions intensity by 56% in franchised hotels by 2030 (baseline 2008)",
+    "energy efficiency improvements",
+    "emissions tracking through LightStay system",
+    "renewable energy adoption",
+    "supply chain engagement"
+  ],
+  "adaptation": [
+    "disaster preparedness for hotels",
+    "investment in resilient infrastructure",
+    "risk mapping using climate indices",
+    "operational adjustments in high-risk regions"
+  ],
+  "resilience": [
+    "integrates climate risk into enterprise risk management (ERM)",
+    "conducts scenario analysis across short-, medium-, and long-term horizons",
+    "engages stakeholders across its value chain to strengthen resilience"
+  ]
+}

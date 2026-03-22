@@ -1,0 +1,19 @@
+WEC Energy Group Climate Strategy
+
+Overview:
+WEC Energy Group is a major U.S. energy provider focused on delivering reliable, affordable, and cleaner energy. Its climate strategy aligns with long-term emissions reduction and energy transition goals.
+
+Drivers:
+Drivers include stakeholder pressure, regulatory requirements, climate policy frameworks (TCFD), technological innovation, and the need to balance environmental goals with reliable energy supply.
+
+Climate Impacts and Risks:
+Risks include regulatory uncertainty, extreme weather affecting infrastructure, evolving energy markets, and technological changes. Climate risks are integrated into strategic planning and scenario modeling.
+
+Mitigation Strategies:
+WEC targets a 40% reduction in emissions by 2030 and 80% by 2050 (baseline 2005). Strategies include transitioning from coal to natural gas and renewables, expanding wind and solar capacity, improving energy efficiency, and modernizing infrastructure.
+
+Adaptation Strategies:
+Adaptation includes grid resilience improvements, infrastructure upgrades, diversification of energy sources, and planning for extreme weather events and demand variability.
+
+Resilience:
+Resilience is supported through scenario analysis, long-term planning aligned with IPCC pathways, stakeholder engagement, and investment in flexible and reliable energy systems.

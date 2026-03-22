@@ -1,0 +1,35 @@
+{
+  "city": "California",
+  "drivers": [
+    "state climate legislation",
+    "economic opportunities in clean energy",
+    "technological innovation",
+    "long-term sustainability goals"
+  ],
+  "risks": [
+    "wildfires",
+    "drought",
+    "heatwaves",
+    "sea-level rise",
+    "impacts on ecosystems",
+    "impacts on infrastructure",
+    "impacts on communities"
+  ],
+  "mitigation": [
+    "expanding renewable energy",
+    "electrifying transportation",
+    "reducing industrial emissions",
+    "promoting sustainable land use"
+  ],
+  "adaptation": [
+    "water management",
+    "wildfire risk reduction",
+    "coastal protection",
+    "climate-resilient infrastructure development"
+  ],
+  "resilience": [
+    "ecosystem restoration",
+    "community preparedness",
+    "integrated climate policy planning"
+  ]
+}

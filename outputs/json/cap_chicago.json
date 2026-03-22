@@ -1,0 +1,34 @@
+{
+  "city": "Chicago",
+  "drivers": [
+    "federal and state climate policies",
+    "economic incentives for clean energy",
+    "urban sustainability goals",
+    "strong public demand for environmental action"
+  ],
+  "risks": [
+    "extreme heat",
+    "flooding",
+    "poor air quality",
+    "threats to infrastructure systems",
+    "disproportionate effects on vulnerable communities"
+  ],
+  "mitigation": [
+    "renewable energy adoption",
+    "energy-efficient buildings",
+    "expanded public transportation",
+    "reduced reliance on fossil fuels",
+    "policies encouraging sustainable development and emissions reduction"
+  ],
+  "adaptation": [
+    "flood control systems",
+    "green roofs",
+    "urban cooling strategies",
+    "improved stormwater infrastructure"
+  ],
+  "resilience": [
+    "strengthening community capacity",
+    "protecting critical infrastructure",
+    "ensuring equitable access to resources during climate-related disruptions"
+  ]
+}

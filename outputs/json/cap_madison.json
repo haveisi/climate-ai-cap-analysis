@@ -1,0 +1,34 @@
+{
+  "city": "Madison",
+  "drivers": [
+    "local climate commitments",
+    "state-level policy alignment",
+    "economic opportunities in renewable energy",
+    "strong community demand for sustainability and climate justice"
+  ],
+  "risks": [
+    "extreme rainfall",
+    "flooding",
+    "heatwaves",
+    "infrastructure strain",
+    "higher risk for vulnerable populations including low-income communities and elderly residents during extreme climate events"
+  ],
+  "mitigation": [
+    "transition to renewable electricity",
+    "increase energy efficiency in residential and commercial buildings",
+    "expand public transit",
+    "promote electric vehicle adoption",
+    "reduce emissions from municipal operations"
+  ],
+  "adaptation": [
+    "improve stormwater management systems",
+    "expand green infrastructure",
+    "increase urban tree canopy",
+    "develop heat mitigation strategies such as cooling centers"
+  ],
+  "resilience": [
+    "community-based resilience through emergency preparedness programs",
+    "support for vulnerable populations",
+    "long-term investments in sustainable infrastructure"
+  ]
+}

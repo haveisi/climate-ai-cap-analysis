@@ -1,0 +1,33 @@
+{
+  "city": "\u00d8rsted",
+  "drivers": [
+    "global decarbonization goals",
+    "climate science (IPCC)",
+    "economic competitiveness of renewable energy",
+    "corporate transformation from fossil-based to green energy systems"
+  ],
+  "risks": [
+    "rising temperatures",
+    "biodiversity loss",
+    "extreme weather events",
+    "energy system instability"
+  ],
+  "mitigation": [
+    "replacing fossil fuels with renewable energy (wind and solar)",
+    "accelerating electrification",
+    "improving energy efficiency",
+    "scaling green energy infrastructure",
+    "aiming for near carbon neutrality"
+  ],
+  "adaptation": [
+    "building resilient energy systems",
+    "improving grid reliability",
+    "integrating variable renewable energy",
+    "developing scalable technologies for future energy demand"
+  ],
+  "resilience": [
+    "systemic transformation of energy systems",
+    "diversification of renewable energy sources",
+    "alignment with long-term climate scenarios to ensure sustainable and reliable energy supply"
+  ]
+}
